@@ -1,0 +1,14 @@
+body {
+    background-color: #E4F9FF;
+}
+
+header {
+    font-size: 1.5rem;
+}
+
+
+.home {
+     display: block;
+    margin: auto;
+    width: 25rem;
+}

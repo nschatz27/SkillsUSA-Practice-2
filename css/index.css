@@ -1,0 +1,24 @@
+body {
+    background-color: #E4F9FF;
+}
+
+header {
+    font-size: 1.5rem;
+}
+
+.info {
+    background-color: #9EE9FF;
+    border-radius: 2rem;
+    height: 15rem;
+}
+
+.news {
+    background-color: #9EE9FF;
+    border-radius: 2rem;
+    height: 25rem;
+}
+
+img {
+    width: 25rem;
+    border-radius: 2rem;
+}
